@@ -1,0 +1,200 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #1e1e2f, #2c2c54);
+    color: #fff;
+}
+
+/* MENU */
+.menu {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    background: rgba(0, 0, 0, 0.6);
+    padding: 15px;
+    backdrop-filter: blur(10px);
+}
+
+.menu a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    position: relative;
+    transition: 0.3s;
+}
+
+/* ANIMAÇÃO NO MENU */
+.menu a::after {
+    content: "";
+    width: 0%;
+    height: 2px;
+    background: #00d4ff;
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    transition: 0.3s;
+}
+
+.menu a:hover::after {
+    width: 100%;
+}
+
+.menu a:hover {
+    color: #00d4ff;
+}
+
+/* CONTAINER */
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px;
+    animation: fadeIn 1s ease-in-out;
+}
+
+/* ANIMAÇÃO DE ENTRADA */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* FOTO */
+.foto {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-bottom: 20px;
+
+    border: 3px solid #00d4ff;
+
+    box-shadow: 0 0 25px rgba(0, 212, 255, 0.5);
+
+    transition: 0.4s;
+}
+
+/* efeito ao passar o mouse */
+.foto:hover {
+    transform: scale(1.1) rotate(2deg);
+    box-shadow: 0 0 40px rgba(0, 212, 255, 0.8);
+}
+
+/* TITULOS */
+h1 {
+    margin-bottom: 15px;
+}
+
+h2 {
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+/* TEXTO */
+p {
+    max-width: 600px;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+/* LISTA */
+ul {
+    list-style: none;
+}
+
+ul li {
+    margin: 5px 0;
+}
+
+/* PROJETOS */
+.projetos {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+/* CARD */
+.card {
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(10px);
+    padding: 20px;
+    border-radius: 15px;
+    width: 250px;
+    text-align: center;
+    transition: 0.4s;
+    border: 1px solid rgba(255,255,255,0.1);
+}
+
+/* ANIMAÇÃO HOVER CARD */
+.card:hover {
+    transform: translateY(-10px) scale(1.03);
+    box-shadow: 0 10px 25px rgba(0, 212, 255, 0.3);
+}
+
+/* LINKS */
+.card a {
+    display: inline-block;
+    margin-top: 10px;
+    color: #00d4ff;
+    text-decoration: none;
+}
+
+/* FORMULÁRIO */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    width: 300px;
+    margin-top: 20px;
+}
+
+/* INPUTS */
+input, textarea {
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+}
+
+/* BOTÃO */
+button {
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background: #00d4ff;
+    color: #000;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* ANIMAÇÃO BOTÃO */
+button:hover {
+    background: #00aacc;
+    transform: scale(1.05);
+}
+
+/* RESPONSIVO */
+@media (max-width: 600px) {
+    .container {
+        padding: 20px;
+    }
+
+    .menu {
+        flex-direction: column;
+        align-items: center;
+    }
+}
